@@ -31,5 +31,21 @@ app.post('/v1/signin', async(c) => {
 
 })
 
+// added middleware to check for Authorization header
+app.use(async (c, next) => {
+  if(c.req.header('Authorization')){
+    console.log('Authorization header is present')
+    await next()
+  }else{
+    return c.json({ error: 'Unauthorized' }, 401)
+  }
+  })
+
+
+
+  app.get('/v1/profile', async(c) => {
+    return c.json({ message: 'This is a protected route' })
+  })
+
 
 export default app
