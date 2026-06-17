@@ -66,3 +66,7 @@ npm run deploy
 - Use `core_db_url` for schema generation and initial migrations.
 - After schema setup, switch to the Prisma Accelerate connection pooling URL for production or Cloudflare deployment.
 - Make sure `DATABASE_URL` in the Cloudflare application variables points to the connection pool URL.
+- I used wrangler cli -> ```bash wrangler login``` to connect with my cloudflare account
+
+
+
