@@ -1,4 +1,3 @@
-```txt
 # My App
 
 A Cloudflare Workers application using:
